@@ -1,0 +1,24 @@
+{
+  "name": "node-auto-attach",
+  "version": "1.0.0",
+  "description": "Automatically attach to Node.js debugger and open DevTools",
+  "type": "module",
+  "main": "dist/node-auto-attach-bootstrap.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --inspect dist/node-auto-attach-bootstrap.js",
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "node",
+    "debugger",
+    "inspector",
+    "devtools",
+    "auto-attach"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
